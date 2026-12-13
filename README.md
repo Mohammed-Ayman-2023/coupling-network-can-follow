@@ -2,11 +2,11 @@
 
 **Ceilings, Floors and Model-Aligned Pairing for Few-Step Flow Matching**
 
-Code, run records and analysis scripts for the paper by Mohammed A. Elboghdadi, Ahmed Abbas, Abdulrahman Taha,
+Code, run records and analysis scripts for the paper by Mohammed A. Elboghdadi, Ahmed Abbas, Abdelrahman Taha,
 Amr Yassir, Amir Elsamahy, Ahmed Abdelaal and Ahmed S. Abdelsamea (Zewail City of Science and Technology,
 Brownian Labs, University of Waterloo, Cairo University).
 
-> Status: under review. The paper link and BibTeX entry will be added here when the preprint is public.
+> Status: Submitted. The paper link and BibTeX entry will be added here when the preprint is public.
 
 ## What the paper shows
 

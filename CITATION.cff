@@ -11,7 +11,7 @@ authors:
     given-names: Ahmed
     affiliation: "Zewail City of Science and Technology; Brownian Labs"
   - family-names: Taha
-    given-names: Abdulrahman
+    given-names: Abdelrahman
     affiliation: "Zewail City of Science and Technology"
   - family-names: Yassir
     given-names: Amr
@@ -39,7 +39,7 @@ preferred-citation:
     - family-names: Abbas
       given-names: Ahmed
     - family-names: Taha
-      given-names: Abdulrahman
+      given-names: Abdelrahman
     - family-names: Yassir
       given-names: Amr
     - family-names: Elsamahy

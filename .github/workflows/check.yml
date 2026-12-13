@@ -1,0 +1,23 @@
+name: check
+on: [push, pull_request]
+jobs:
+  tables:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install analysis dependencies
+        run: pip install numpy scipy
+      - name: Byte-compile all code
+        run: python -m py_compile mnist/*.py gpu/*.py gpu/provenance/*.py analysis/*.py tools/*.py
+      - name: Recompute the paper's tables from paper_results/
+        run: python analysis/paper_tables.py
+      - name: Recompute the endpoint-risk ranking
+        run: python analysis/endpoint_ranking.py
+      - name: Generated files are up to date
+        run: |
+          python tools/make_commands.py
+          python tools/make_notebooks.py
+          git diff --exit-code scripts/reproduce_mnist.sh gpu/notebooks/

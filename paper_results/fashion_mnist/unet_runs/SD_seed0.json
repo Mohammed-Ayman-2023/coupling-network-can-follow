@@ -1,0 +1,106 @@
+{
+ "name": "SD_seed0",
+ "args": {
+  "arm": "SD",
+  "seed": 0,
+  "steps": 10000,
+  "batch": 64,
+  "ch": 16,
+  "lr": 0.0005,
+  "eps": 0.001,
+  "warmup": 2000,
+  "refit": 2000,
+  "k": 16,
+  "beta_max": 0.5,
+  "mac_k": 0.3,
+  "mac_lambda": 4.0,
+  "mac_official": 0,
+  "mac_warm": 4100,
+  "mac_paper": 0,
+  "gamma": 0.01,
+  "pairs": "",
+  "init": "",
+  "tag": "",
+  "n": 5000,
+  "sigc": 0.05,
+  "alpha": 0.5,
+  "down": 4,
+  "basis": "pca",
+  "noise": "clean",
+  "acode": 0.5,
+  "K": 64,
+  "tau": "auto",
+  "within": "psot",
+  "rc_B": 2048,
+  "rc_R": 32,
+  "rc_eta": 0.25,
+  "dp_basis": "pca",
+  "sn_L": 0.0,
+  "sn_mlp": 0,
+  "dp_codes": "own"
+ },
+ "eval": {
+  "1": {
+   "fd_indep": 179.5032059944072,
+   "kid_indep": 421.04068398475647,
+   "nn_ratio": 0.9771174192428589,
+   "nn_dist": 8.037006378173828,
+   "precision": 0.869,
+   "recall": 0.1365,
+   "class_balance": 0.9709678695671442,
+   "fd": null,
+   "speckle": 0.0008335459183673469
+  },
+  "2": {
+   "fd_indep": 111.87105400872423,
+   "kid_indep": 263.7101709842682,
+   "nn_ratio": 0.9735236763954163,
+   "nn_dist": 8.164112091064453,
+   "precision": 0.893,
+   "recall": 0.393,
+   "class_balance": 0.9818502563074526,
+   "fd": null,
+   "speckle": 0.0058820153061224486
+  },
+  "4": {
+   "fd_indep": 70.14158169016758,
+   "kid_indep": 161.80109977722168,
+   "nn_ratio": 0.9718694090843201,
+   "nn_dist": 8.56938362121582,
+   "precision": 0.8645,
+   "recall": 0.621,
+   "class_balance": 0.9870045548357811,
+   "fd": null,
+   "speckle": 0.01483609693877551
+  },
+  "10": {
+   "fd_indep": 42.82912355197999,
+   "kid_indep": 92.02289581298828,
+   "nn_ratio": 0.9734294414520264,
+   "nn_dist": 9.061525344848633,
+   "precision": 0.826,
+   "recall": 0.76,
+   "class_balance": 0.9900388693025591,
+   "fd": null,
+   "speckle": 0.024253188775510203
+  },
+  "50": {
+   "fd_indep": 29.77745654031428,
+   "kid_indep": 57.62133747339249,
+   "nn_ratio": 0.973710834980011,
+   "nn_dist": 9.398712158203125,
+   "precision": 0.796,
+   "recall": 0.814,
+   "class_balance": 0.992561767491227,
+   "fd": null,
+   "speckle": 0.030808035714285715
+  }
+ },
+ "train_minutes": 31.18756951491038,
+ "final_loss": 0.17742799544334412,
+ "log": {
+  "sd": {
+   "max_share": 11.970314015644458
+  }
+ }
+}

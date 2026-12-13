@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "The Coupling a Network Can Follow: Ceilings, Floors and Model-Aligned Pairing for Few-Step Flow Matching"
+type: software
+license: MIT
+authors:
+  - family-names: Elboghdadi
+    given-names: Mohammed A.
+    affiliation: "Zewail City of Science and Technology; Brownian Labs"
+  - family-names: Abbas
+    given-names: Ahmed
+    affiliation: "Zewail City of Science and Technology; Brownian Labs"
+  - family-names: Taha
+    given-names: Abdulrahman
+    affiliation: "Zewail City of Science and Technology"
+  - family-names: Yassir
+    given-names: Amr
+    affiliation: "Zewail City of Science and Technology"
+  - family-names: Elsamahy
+    given-names: Amir
+    affiliation: "Zewail City of Science and Technology"
+  - family-names: Abdelaal
+    given-names: Ahmed
+    affiliation: "University of Waterloo"
+  - family-names: Abdelsamea
+    given-names: Ahmed S.
+    affiliation: "Zewail City of Science and Technology; Faculty of Engineering, Cairo University"
+keywords:
+  - flow matching
+  - optimal transport
+  - few-step generation
+  - generative models
+preferred-citation:
+  type: article
+  title: "The Coupling a Network Can Follow: Ceilings, Floors and Model-Aligned Pairing for Few-Step Flow Matching"
+  authors:
+    - family-names: Elboghdadi
+      given-names: Mohammed A.
+    - family-names: Abbas
+      given-names: Ahmed
+    - family-names: Taha
+      given-names: Abdulrahman
+    - family-names: Yassir
+      given-names: Amr
+    - family-names: Elsamahy
+      given-names: Amir
+    - family-names: Abdelaal
+      given-names: Ahmed
+    - family-names: Abdelsamea
+      given-names: Ahmed S.
+  year: 2026

@@ -1,0 +1,4 @@
+# gpu/gpu_benchmark.py (CIFAR-10 / SiT); install a CUDA build of torch first (https://pytorch.org)
+-r requirements.txt
+torchvision>=0.16
+pytorch-fid>=0.3

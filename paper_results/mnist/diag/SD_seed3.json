@@ -1,0 +1,70 @@
+{
+ "name": "SD_seed3",
+ "arm": "SD",
+ "k": null,
+ "dataset": "mnist",
+ "n": 5000,
+ "noises": 1000,
+ "GAP": 10.196099560100043,
+ "geometry": "SD",
+ "nn_fidelity": 0.062,
+ "median_output_error": 12.265052287521073,
+ "median_rho": 0.11253227387196288,
+ "ideal_map": {
+  "delta_acc": {
+   "0.125": 0.434,
+   "0.25": 0.576,
+   "0.5": 0.769
+  },
+  "nn_fidelity": 0.963,
+  "median_error": 1.8495564810010325,
+  "median_max_weight": 0.8500760263185396
+ },
+ "network": {
+  "delta_acc": {
+   "0.125": 0.0,
+   "0.25": 0.0,
+   "0.5": 0.001
+  }
+ },
+ "bound": {
+  "partner_in_cell": 1.0,
+  "median_gap": 17.139686259397322,
+  "segment_gain": {
+   "median": 2.1775102568049314,
+   "p90": 3.48970568674744,
+   "p99": 4.9994326568798915,
+   "max": 7.406620309443305
+  },
+  "by_delta": {
+   "0.125": {
+    "delta": 1.2745124450125054,
+    "median_Lstar": 59.603760616079306,
+    "allowed_p99": 0.002,
+    "allowed_max": 0.011,
+    "observed": 0.0,
+    "auc_nn": 0.5751083293211362,
+    "lemma_violations": 0
+   },
+   "0.25": {
+    "delta": 2.5490248900250108,
+    "median_Lstar": 47.88433271055806,
+    "allowed_p99": 0.024,
+    "allowed_max": 0.043,
+    "observed": 0.0,
+    "auc_nn": 0.575245890363849,
+    "lemma_violations": 0
+   },
+   "0.5": {
+    "delta": 5.0980497800500215,
+    "median_Lstar": 25.6597478198682,
+    "allowed_p99": 0.142,
+    "allowed_max": 0.19,
+    "observed": 0.001,
+    "auc_nn": 0.5833276016232203,
+    "lemma_violations": 0
+   }
+  }
+ },
+ "minutes": 0.726519505182902
+}

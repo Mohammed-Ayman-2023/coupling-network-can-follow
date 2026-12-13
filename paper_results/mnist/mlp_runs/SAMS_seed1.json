@@ -1,0 +1,70 @@
+{
+ "arm": "SAMS",
+ "seed": 1,
+ "n": 5000,
+ "steps": 15000,
+ "batch": 128,
+ "eps": 0.001,
+ "width": 512,
+ "train_minutes": 7.754878115653992,
+ "exposure_chi2": 0.0025091606987847222,
+ "log": {
+  "refits": []
+ },
+ "eval": {
+  "1": {
+   "fd": 612.5551340257475,
+   "precision": 0.981,
+   "recall": 0.1085,
+   "curvature": 0.0,
+   "class_tv": 0.1953,
+   "low_conf": 0.1165,
+   "copy_rate": 0.0,
+   "median_nn_dist": 9.684352215388003
+  },
+  "2": {
+   "fd": 523.893323866963,
+   "precision": 0.971,
+   "recall": 0.1605,
+   "curvature": 0.0690363347530365,
+   "class_tv": 0.15780000000000002,
+   "low_conf": 0.111,
+   "copy_rate": 0.0,
+   "median_nn_dist": 10.84690784909328
+  },
+  "4": {
+   "fd": 533.3123508692975,
+   "precision": 0.9625,
+   "recall": 0.1505,
+   "curvature": 0.1068890392780304,
+   "class_tv": 0.1583,
+   "low_conf": 0.108,
+   "copy_rate": 0.0,
+   "median_nn_dist": 11.995363340757361
+  },
+  "10": {
+   "fd": 544.1755584277987,
+   "precision": 0.959,
+   "recall": 0.163,
+   "curvature": 0.13847625255584717,
+   "class_tv": 0.1673,
+   "low_conf": 0.104,
+   "copy_rate": 0.0,
+   "median_nn_dist": 12.836224350153273
+  },
+  "50": {
+   "fd": 542.2124491162671,
+   "precision": 0.9555,
+   "recall": 0.1725,
+   "curvature": 0.16553710401058197,
+   "class_tv": 0.1763,
+   "low_conf": 0.107,
+   "copy_rate": 0.0,
+   "median_nn_dist": 13.32116361306077
+  }
+ },
+ "fidelity_geo": 0.0165,
+ "fidelity_own": null,
+ "onestep_nn_dist_median": 9.659769058227539,
+ "total_minutes": 8.102537802855174
+}

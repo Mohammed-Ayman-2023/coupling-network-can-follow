@@ -1,0 +1,81 @@
+{
+ "name": "FSAC_k16_seed1",
+ "arm": "FSAC",
+ "k": 16,
+ "dataset": "fashion_mnist",
+ "n": 5000,
+ "noises": 1000,
+ "GAP": 8.073187699704558,
+ "geometry": "PSOT_k (beta=0) geometry",
+ "nn_fidelity": 0.024,
+ "median_output_error": 11.233738434161687,
+ "median_rho": 0.08595062818419312,
+ "ideal_map": {
+  "delta_acc": {
+   "0.125": 0.031,
+   "0.25": 0.079,
+   "0.5": 0.255
+  },
+  "nn_fidelity": 0.599,
+  "median_error": 5.369496634495184,
+  "median_max_weight": 0.2961695640226513
+ },
+ "network": {
+  "delta_acc": {
+   "0.125": 0.0,
+   "0.25": 0.0,
+   "0.5": 0.0
+  }
+ },
+ "bound": {
+  "partner_in_cell": 0.994,
+  "median_gap": 12.433680355272848,
+  "segment_gain": {
+   "median": 5.830311211889376,
+   "p90": 10.728757053087715,
+   "p99": 16.597174168181542,
+   "max": 22.7877339413884
+  },
+  "by_delta": {
+   "0.125": {
+    "delta": 1.0091484624630698,
+    "median_Lstar": 63.2505109943365,
+    "allowed_p99": 0.079,
+    "allowed_max": 0.156,
+    "observed": 0.0,
+    "auc_nn": 0.5640368852459017,
+    "lemma_violations": 0
+   },
+   "0.25": {
+    "delta": 2.0182969249261395,
+    "median_Lstar": 50.636556413991165,
+    "allowed_p99": 0.146,
+    "allowed_max": 0.232,
+    "observed": 0.0,
+    "auc_nn": 0.5693732923497268,
+    "lemma_violations": 0
+   },
+   "0.5": {
+    "delta": 4.036593849852279,
+    "median_Lstar": 22.907328902614623,
+    "allowed_p99": 0.412,
+    "allowed_max": 0.498,
+    "observed": 0.0,
+    "auc_nn": 0.6574026639344263,
+    "lemma_violations": 0
+   }
+  }
+ },
+ "realized_temperature": {
+  "mse": {
+   "0.001": 0.11548000839692026,
+   "0.003": 0.06706735023822152,
+   "0.01": 0.05973897171774149,
+   "0.03": 0.11977331547165411,
+   "0.1": 0.17158152378335295,
+   "inf": 0.20164366070518153
+  },
+  "eps_eff": "0.01"
+ },
+ "minutes": 11.212706462542217
+}

@@ -1,0 +1,16 @@
+# data and everything the scripts write
+data/
+results/
+raw/
+out/
+*.pt
+*.ckpt
+*.npz.tmp.npz
+*.tmp
+# keep the bundled evaluators and potentials
+!assets/**
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

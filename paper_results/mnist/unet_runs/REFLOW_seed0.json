@@ -1,0 +1,103 @@
+{
+ "name": "REFLOW_seed0",
+ "args": {
+  "arm": "REFLOW",
+  "seed": 0,
+  "steps": 10000,
+  "batch": 64,
+  "ch": 16,
+  "lr": 0.0005,
+  "eps": 0.001,
+  "warmup": 2000,
+  "refit": 2000,
+  "k": 16,
+  "beta_max": 0.5,
+  "mac_k": 0.3,
+  "mac_lambda": 4.0,
+  "mac_official": 0,
+  "mac_warm": 4100,
+  "mac_paper": 0,
+  "gamma": 0.01,
+  "pairs": "results/mnist/reflow/pairs_IND_seed0.npz",
+  "init": "results/mnist/unet/weights/IND_seed0.pt",
+  "tag": "",
+  "n": 5000,
+  "sigc": 0.05,
+  "alpha": 0.5,
+  "down": 4,
+  "basis": "pca",
+  "noise": "clean",
+  "acode": 0.5,
+  "K": 64,
+  "tau": "auto",
+  "within": "psot",
+  "rc_B": 2048,
+  "rc_R": 32,
+  "rc_eta": 0.25,
+  "dp_basis": "pca",
+  "dp_codes": "own"
+ },
+ "eval": {
+  "1": {
+   "fd_indep": 52.36560144877714,
+   "kid_indep": 89.80488777160645,
+   "nn_ratio": 0.9753443598747253,
+   "nn_dist": 11.94515609741211,
+   "precision": 0.6385,
+   "recall": 0.806,
+   "class_balance": 0.9918209803149635,
+   "fd": 224.3176579579681,
+   "speckle": 0.02289732142857143
+  },
+  "2": {
+   "fd_indep": 46.8317992607748,
+   "kid_indep": 76.02286338806152,
+   "nn_ratio": 0.9766883254051208,
+   "nn_dist": 12.102579116821289,
+   "precision": 0.6085,
+   "recall": 0.86,
+   "class_balance": 0.9933701859882027,
+   "fd": 196.20538119436446,
+   "speckle": 0.025790816326530613
+  },
+  "4": {
+   "fd_indep": 43.45092085762745,
+   "kid_indep": 69.59738582372665,
+   "nn_ratio": 0.9750117063522339,
+   "nn_dist": 12.111274719238281,
+   "precision": 0.603,
+   "recall": 0.8695,
+   "class_balance": 0.994219465227034,
+   "fd": 177.97969575070184,
+   "speckle": 0.025636479591836736
+  },
+  "10": {
+   "fd_indep": 40.02704932512809,
+   "kid_indep": 63.60073387622833,
+   "nn_ratio": 0.9727122783660889,
+   "nn_dist": 12.111305236816406,
+   "precision": 0.598,
+   "recall": 0.886,
+   "class_balance": 0.9949055851199159,
+   "fd": 161.1940463213141,
+   "speckle": 0.025123086734693878
+  },
+  "50": {
+   "fd_indep": 38.09356778260445,
+   "kid_indep": 61.02609634399414,
+   "nn_ratio": 0.9725023508071899,
+   "nn_dist": 12.042953491210938,
+   "precision": 0.5895,
+   "recall": 0.8895,
+   "class_balance": 0.9950407913026167,
+   "fd": 150.51829431943213,
+   "speckle": 0.024528698979591836
+  }
+ },
+ "train_minutes": 28.075579802195232,
+ "final_loss": 0.008486145454458893,
+ "log": {
+  "pairs": "results/mnist/reflow/pairs_IND_seed0.npz",
+  "init": "results/mnist/unet/weights/IND_seed0.pt"
+ }
+}

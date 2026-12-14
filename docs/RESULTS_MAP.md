@@ -36,7 +36,7 @@ in `scripts/reproduce_mnist.sh`.
 |---|---|---|
 | CIFAR-10 table (U-Net; IND, MBOT, MAC, SD, PSOT₂₄/₁₂₈, F-SAC₂₄/₁₂₈), paired tests, fidelity | `paper_results/cifar10/unet_runs.json` | `analysis/paper_tables.py` |
 | "earlier batch" F-SAC₁₂₈ refitted on 8,192 noises (one-step FID 196.9) | `paper_results/cifar10/unet_runs_pool8192_earlier.json` | `analysis/paper_tables.py` |
-| SiT-S/2 (one seed: 404.6 / 175.2 / 166.3 one-step FID for IND / SD / F-SAC) | `paper_results/cifar10/sit_runs.json` | `analysis/paper_tables.py` |
+| SiT-S/2, 3 paired seeds (one-step FID 403.6 / 179.3 / 172.8 for IND / SD / F-SAC; F-SAC − SD −6.5, 95% CI [−16.4, 3.3]; no step count Holm-significant) | `paper_results/cifar10/sit_runs.json` | `analysis/paper_tables.py` |
 
 Each CIFAR-10 record also holds the run's settings, training time, improved precision / recall, and the coupling
 diagnostics (required gain L*, segment gains, F-SAC balance), as written by `gpu/gpu_benchmark.py`.

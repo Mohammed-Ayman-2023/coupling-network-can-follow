@@ -12,7 +12,7 @@ prints the paper's tables; `docs/RESULTS_MAP.md` says which record backs which n
 | `fashion_mnist/unet_runs/`, `fashion_mnist/diag/`, `fashion_mnist/e11_network.json` | the same for Fashion-MNIST | same |
 | `cifar10/unet_runs.json` | CIFAR-10 U-Net, one entry per (arm, seed): FID at 1/2/4/10 steps, precision/recall, diagnostics, settings | `gpu/gpu_benchmark.py` |
 | `cifar10/unet_runs_pool8192_earlier.json` | earlier CIFAR-10 batch with F-SAC refitted on 8,192 noises (quoted once in the paper) | earlier revision of `gpu/gpu_benchmark.py` |
-| `cifar10/sit_runs.json` | CIFAR-10 SiT-S/2: seed 0 of IND, SD, F-SAC₁₂₈ (the paper's one-seed result) and IND seed 1; seeds 1–2 will be added when complete | `gpu/provenance/gpu_benchmark_sit_revision.py` |
+| `cifar10/sit_runs.json` | CIFAR-10 SiT-S/2: IND, SD and F-SAC₁₂₈, seeds 0–2 (60k steps, F-SAC refit pool 2¹³). F-SAC seed 1 was resumed from its finished checkpoint and only evaluated in the recorded session, so its `train_hours` is not its training time | `gpu/provenance/gpu_benchmark_sit_revision.py` |
 
 Notes
 

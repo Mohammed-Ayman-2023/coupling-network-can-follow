@@ -28,7 +28,8 @@ On MNIST (U-Net, 5 paired seeds) F-SAC₁₆ halves one-step FD against semidisc
 −379, 95% CI [−396, −362]) and beats PSOT₁₆ by 137; all 15 pairwise comparisons of F-SAC, PSOT and SD at 1–50 steps
 survive Holm correction (p ≤ 6·10⁻⁴). F-SAC is also best at one step on Fashion-MNIST. On CIFAR-10 (U-Net, 3 seeds)
 its gain over semidiscrete OT is small (one-step FID 202.1 vs 205.1, not significant after Holm correction;
-significant at 2 and 10 steps), while it beats PSOT₁₂₈ at every step count.
+significant at 2 and 10 steps), while it beats PSOT₁₂₈ at every step count. On a transformer (SiT-S/2, 3 seeds) F-SAC₁₂₈ has lower one-step
+FID than semidiscrete OT in every seed (172.8 vs 179.3; −6.5, 95% CI [−16.4, 3.3]), not significant after Holm correction.
 The exact numbers, with the commands that produce them, are in [docs/RESULTS_MAP.md](docs/RESULTS_MAP.md).
 
 ## Repository layout
@@ -90,7 +91,7 @@ cells, or run `gpu/gpu_benchmark.py` with the `BENCH_*` environment variables de
 | `SD` | entropic semidiscrete OT (ε = 10⁻³), potentials fitted by stochastic semi-dual ascent | Genevay et al., 2016; Peyré and Cuturi, 2019 |
 | `PSOT` | semidiscrete OT in a k-dim. PCA subspace | ours |
 | `FSAC` | F-SAC: semidiscrete OT in a model-aligned feature space | **this paper** |
-| `MAC`, `MACFULL` / `MACSEL` | Model-Aligned Coupling | Lin, Yao and Liu, 2025 (ported from the official code) |
+| `MAC`, `MACFULL` / `MACSEL` | Model-Aligned Coupling | Lin, Yao, Zhou and Liu, CVPR Findings 2026; selection rules ported from the authors' code, [tmllab/2026_CVPR_MAC](https://github.com/tmllab/2026_CVPR_MAC) |
 | `RCP`, `RCPAS` | ReCouple, ReCouple-AS | our re-implementation |
 | `REFLOW` | one round of reflow | Liu et al., 2023 |
 | `ISD`, `DP`, `TA` | structured sources (mixture with WC-PSOT, PCA-code source, low-frequency prior) | ours / re-implementation |

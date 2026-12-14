@@ -228,13 +228,19 @@ def sit(root):
     p = os.path.join(root, "cifar10", "sit_runs.json")
     if not os.path.exists(p):
         return
-    S = json.load(open(p)); seeds = sorted({int(k.rsplit("_seed", 1)[1]) for k in S})
-    print("\n== CIFAR-10, SiT-S/2 (F-SAC refitted on 2^13 noises): FID by seed")
-    for s in seeds:
-        row = {a: S.get(f"{a}_seed{s}") for a in ("IND", "SD", "FSAC_k128")}
-        print(f"  seed {s}: " + "  ".join(f"{a} " + "/".join(f"{r[f'fid_nfe{n}']:.1f}" for n in ('1', '2', '4', '10'))
-                                          for a, r in row.items() if r and r.get("done")))
-
+    S = json.load(open(p)); nfes = ("1", "2", "4", "10")
+    get = lambda arm: {int(k.rsplit("_seed", 1)[1]): v for k, v in S.items() if k.rsplit("_seed", 1)[0] == arm and v.get("done")}
+    print("\n== CIFAR-10, SiT-S/2 (F-SAC refitted on 2^13 noises): FID, mean ± s.d. over seeds")
+    for lab, arm in (("Independent", "IND"), ("Semidiscrete OT", "SD"), ("F-SAC_128", "FSAC_k128")):
+        G = get(arm)
+        print(f"  {lab:16s} ({len(G)}) " + " ".join(f"{ms([g[f'fid_nfe{n}'] for g in G.values()], 1):>14s}" for n in nfes))
+    A, B = get("FSAC_k128"), get("SD"); s_ = sorted(set(A) & set(B))
+    if len(s_) < 2:
+        return
+    print("  F-SAC_128 vs SD (paired by seed):")
+    ps = [show_test(f"    NFE {n} (per seed: " + ", ".join(f"{A[i][f'fid_nfe{n}'] - B[i][f'fid_nfe{n}']:+.1f}" for i in s_) + ")",
+                    np.array([A[i][f"fid_nfe{n}"] for i in s_]), np.array([B[i][f"fid_nfe{n}"] for i in s_]), dec=1) for n in nfes]
+    print(f"    Holm over the four step counts: {', '.join(f'{x:.2g}' for x in holm(ps))}")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--root", default="paper_results"); a = ap.parse_args()
